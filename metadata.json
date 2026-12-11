@@ -1,0 +1,6 @@
+{
+  "name": "Gesture 3D Christmas Tree",
+  "description": "Step-by-step hand-gesture controlled 3D dot-matrix LED Christmas tree in a 9:16 vertical split-screen.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
